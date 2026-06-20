@@ -2,7 +2,8 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Chat Realtime Demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protótipo Chat Realtime</title>
 
     <link rel="stylesheet" href="chat-demo.css">
 </head>
@@ -21,9 +22,15 @@
 
     <div id="mensagens"></div>
 
-    <input id="textoMensagem">
+    <input
+        id="textoMensagem"
+        type="text"
+        placeholder="Digite uma mensagem..."
+    >
 
-    <button>Enviar</button>
+    <button id="btnEnviar">
+        Enviar
+    </button>
 
     <script src="chat-demo.js"></script>
 

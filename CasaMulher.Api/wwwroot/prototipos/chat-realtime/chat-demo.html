@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protótipo Chat Realtime</title>
+
+    <link rel="stylesheet" href="chat-demo.css">
+</head>
+<body>
+
+    <h1>Protótipo Chat Realtime</h1>
+
+    <select id="usuario">
+        <option>Funcionário A</option>
+        <option>Funcionário B</option>
+        <option>Recepção</option>
+        <option>Administração</option>
+    </select>
+
+    <div id="usuarios"></div>
+
+    <div id="mensagens"></div>
+
+    <input
+        id="textoMensagem"
+        type="text"
+        placeholder="Digite uma mensagem..."
+    >
+
+    <button id="btnEnviar">
+        Enviar
+    </button>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.7/signalr.min.js"></script>
+    <script src="chat-demo.js"></script>
+
+</body>
+</html>

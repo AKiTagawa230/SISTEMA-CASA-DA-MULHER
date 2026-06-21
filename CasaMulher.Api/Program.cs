@@ -209,6 +209,7 @@ else
 }
 
 builder.Services.AddControllers();
+// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddSignalR();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen(options =>
@@ -263,6 +264,11 @@ if (runDemoSeed)
 
 app.UseHttpsRedirection();
 
+// PROTÓTIPO CHAT REALTIME
+// REMOVER APÓS VALIDAÇÃO
+
+app.UseStaticFiles();
+
 app.UseRouting();
 app.UseCors("FrontendLocal");
 app.UseRateLimiter();
@@ -270,9 +276,11 @@ app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapControllers();
+// PROTÓTIPO CHAT REALTIME
+// REMOVER APÓS VALIDAÇÃO
 
 app.MapHub<ChatPrototypeHub>(
-    "/prototipo/chat"
+    "/prototipos/chat-realtime/hub"
 );
 
 app.Run();

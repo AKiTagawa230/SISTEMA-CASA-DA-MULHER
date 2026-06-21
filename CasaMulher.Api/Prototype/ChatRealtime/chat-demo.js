@@ -1,7 +1,7 @@
 const connection =
     new signalR.HubConnectionBuilder()
-        .withUrl("https://scaling-space-palm-tree-x55wxx6vg7pp3vvwg-5001.app.github.dev/prototipo/chat")
-        .build();
+    .withUrl("/prototipos/chat-realtime/hub")
+.build();
 
 connection.on(
     "ReceiveMessage",

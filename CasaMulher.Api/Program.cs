@@ -1,4 +1,5 @@
 using System.Text;
+using CasaMulher.Api.Prototype.ChatRealtime;
 using System.Threading.RateLimiting;
 using CasaMulher.Api.Data;
 using CasaMulher.Api.Models;
@@ -208,7 +209,7 @@ else
 }
 
 builder.Services.AddControllers();
-// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
+builder.Services.AddSignalR();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen(options =>
 {
@@ -269,6 +270,10 @@ app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapControllers();
+
+app.MapHub<ChatPrototypeHub>(
+    "/prototipo/chat"
+);
 
 app.Run();
 
